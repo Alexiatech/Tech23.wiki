@@ -1,5 +1,5 @@
 ## Concept | 
-* [Idea & Concept](https://github.com/Alexiatech/Tech23/wiki/Idea-&-Concept)
+* [Idea & Concept](https://github.com/Alexiatech/Tech23/wiki/idea-concept)
 * [Target Audience](https://github.com/cmda-bt/pt-course-21-22/wiki/audience)
 * [Job Stories](https://github.com/Alexiatech/Tech23/wiki/job-stories)
 * [Requirements](https://github.com/cmda-bt/pt-course-21-22/wiki/requirements)

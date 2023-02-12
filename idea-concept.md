@@ -1,0 +1,3 @@
+het concept wat ik heb gekozen is een website die games voor je opslaat zodat je gemakkelijk games kan terug vinden die je later wilt spelen. 
+
+Naast dat je games kan opslaan moet je ingelogd zijn zodat de site weet wat het moet opslaan. Daarom heb ik gekozen om een registratie feature te maken zodat gebruikers zich gemakkelijk kunnen registeren. Naast dat je kan registeren wil ik later de feature liken gebruiken zodat de gebruikers de games kunnen aanvinken. 

@@ -14,3 +14,6 @@ When I save a book, I want  to see that  it is saved, so I can find it back.
 
 Concept 5:
 When I wanna buy secondhand shoes from the internet, I want to send a message to the person how sells them, so I can ask the person about the shoes or buy them from them. 
+
+Concept 6: 
+When i wanna visit a site, i want to registerd myself so, i can order games/clothes without everytime typing my information on the site.

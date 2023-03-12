@@ -1,3 +1,8 @@
-het concept wat ik heb gekozen is een website die games voor je opslaat zodat je gemakkelijk games kan terug vinden die je later wilt spelen. 
+Het idee is om een app te maken die spelen voor je opslaan en later te kopen. voor deze webapplicatie. ik heb gekozen om de feature “account aanmaken” toe te voegen aan mijn webapplicatie. 
 
-Naast dat je games kan opslaan moet je ingelogd zijn zodat de site weet wat het moet opslaan. Daarom heb ik gekozen om een registratie feature te maken zodat gebruikers zich gemakkelijk kunnen registeren. Naast dat je kan registeren wil ik later de feature liken gebruiken zodat de gebruikers de games kunnen aanvinken. 
+
+
+
+## Het concept 
+
+De website is bedoelt voor mensen die gamen en graag de nieuwste games in de gaten willen houden en games bewaren zodat zij weten welke games je wilt kopen in de toekomst. Doordat zij een account hebben kan de website in de gaten houden welke game zij hebben opgeslagen of welke game zij al hebben gekocht. 

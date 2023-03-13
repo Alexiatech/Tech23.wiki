@@ -1,6 +1,3 @@
-Templating 
-
-
 Templating wordt gebruikt voor het generen van een dynamische inhoud.  Het wordt vaak gebruikt in webontwikkeling en softwareontwikkeling om dynamische pagina's te creëren die gegevens van verschillende bronnen kunnen bevatten. Zoals je header en footer blijven hetzelfde dus maak je Daar een aparte template voor zodat je die in je home page kan zetten. 
 
 Hierdoor kan je verschillende content apart aan te passen zonder dat je hele pagina moet aanpassen. 
@@ -13,7 +10,7 @@ Om een te verdiepen welke template engine ik wil gebruiken ben ik gaan onderzoek
 
 Heb alle 3 bekeken en onderzocht en daarin bepaald welke template engine het best bij mij past.
 
-Express handlebars 
+# Express handlebars 
 
 Express Handlebars is een template engine die gebruikt kan worden met de Express web framework voor Node.js. 
 
@@ -25,7 +22,7 @@ Enkele van de belangrijkste functies van Express Handlebars zijn:
 
 	- Helpers: Het stelt ontwikkelaars in staat om aangepaste functies te schrijven die kunnen worden gebruikt om gegevens te formatteren, te manipuleren of te presenteren in de sjablonen.
 
-Handlebars
+# Handlebars
 
 Handlebars is een JavaScript templating engine die wordt gebruikt om dynamische HTML-pagina's te genereren.
 
@@ -41,7 +38,7 @@ Handlebars is een JavaScript templating engine die wordt gebruikt om dynamische 
 
 
 
-EJS (Embedded JavaScript) 
+# EJS (Embedded JavaScript) 
 
 EJS (Embedded JavaScript) is een andere populaire template engine die wordt gebruikt om dynamische HTML-pagina's te genereren. 
 
@@ -54,5 +51,5 @@ EJS (Embedded JavaScript) is een andere populaire template engine die wordt gebr
         - Partials: die kunnen worden gebruikt om herbruikbare HTML-fragmenten te maken en deze op verschillende plaatsen in de sjabloon op te nemen. Dit kan de ontwikkelingstijd verkorten en de code overzichtelijker maken. Het gebruik van includes in EJS wordt bereikt door de <%- include('partial_name') %> tag te gebruiken.
 
 
-Gekozen template engine:
+# Gekozen template engine:
 Ik heb gekozen voor voor EJS omdat dit mij werd aangereden en zag dat best een makkelijk template enige was. Ook omdat de Loops ook erg handig is om te gebruiken voor verschillende pagina’s zodat je niet maar 1 sjabloon kan gebruiken voor 1 pagina maar. 

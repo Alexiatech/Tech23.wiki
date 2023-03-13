@@ -49,10 +49,9 @@ EJS (Embedded JavaScript) is een andere populaire template engine die wordt gebr
 
 	- If-statements: EJS ondersteunt if-statements die programmeurs  om te bepalen welke inhoud moet worden weergegeven op basis van de content op de site. Deze if-statements worden geplaatst tussen <% if (condition) { %> en <% } %> tags.
 
-1. Loops: EJS ondersteunt ook loops zoals for-loops en each-loops, waarmee ontwikkelaars meerdere keren dezelfde HTML-code kunnen genereren. Deze loops worden geplaatst tussen <% for (var i=0; i<array.length; i++) { %> en <% } %> tags.
+        - Loops: EJS ondersteunt ook loops zoals for-loops en each-loops, waarmee ontwikkelaars meerdere keren dezelfde HTML-code kunnen genereren. Deze loops worden geplaatst tussen <% for (var i=0; i<array.length; i++) { %> en <% } %> tags.
 
-
-1. Partials: die kunnen worden gebruikt om herbruikbare HTML-fragmenten te maken en deze op verschillende plaatsen in de sjabloon op te nemen. Dit kan de ontwikkelingstijd verkorten en de code overzichtelijker maken. Het gebruik van includes in EJS wordt bereikt door de <%- include('partial_name') %> tag te gebruiken.
+        - Partials: die kunnen worden gebruikt om herbruikbare HTML-fragmenten te maken en deze op verschillende plaatsen in de sjabloon op te nemen. Dit kan de ontwikkelingstijd verkorten en de code overzichtelijker maken. Het gebruik van includes in EJS wordt bereikt door de <%- include('partial_name') %> tag te gebruiken.
 
 
 Gekozen template engine:

@@ -11,7 +11,7 @@ tijdens mijn process heb ik onderzocht naar:
 - Gekeken wat de Client-side Component zijn.
 
 
-Wat fout ging: 
+# Wat fout ging: 
 alles liep natuurlijk niet altijd soepel. In het begin was ik nog erg zoekend in het process kreeg nog niet echt wat de bedoeling was en deed gewoon mee met de lessen en eigelijk wanneer alles op zijn plek viel voor mij was het al het einden van de deadline. Ik had hier best last van omdat dit project te snel ging voordat ik het ging alles ging begrijpen. voor de volgende project wil ik eerder beginnen aan mij wiki omdat ik nu snap wat er van mij verwacht wordt en hoe ik dit kan toepassen in mijn project. 
 Voor mij vond ik dit een goed leer moment dat ik niet alles gelijk begreep en dat is niet erg zolang ik voor mij het process volg valt alles wel op zijn plek. 
 

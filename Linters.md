@@ -25,7 +25,7 @@ Door het gebruik van JSLint kunnen ontwikkelaars hun code schrijven volgens de b
 
 ￼
 
-Stylelint
+## Stylelint
 
  is een tool die wordt gebruikt om CSS-code te checken op mogelijke problemen en fouten. Het helpt om de kwaliteit van de CSS-code te verbeteren door het vinden van syntax-fouten, ongebruikte CSS-regels, afwijkingen van de stijlgids en andere fouten die je misschien niet hebt opgemerkt. Stylelint kijkt ook of de CSS-code voldoet aan bepaalde best practices en richtlijnen voor het schrijven van CSS, zoals het vermijden van vendor prefixes en het consistent gebruiken van naamgevingsconventies.
 Door het gebruik van Stylelint kunnen ontwikkelaars hun CSS-code schrijven volgens de beste praktijken en richtlijnen, waardoor de code beter onderhoudbaar en schaalbaar wordt. Hierdoor kunnen eventuele problemen en fouten worden opgespoord en opgelost voordat de code wordt geïmplementeerd. Dit zorgt voor een gestandaardiseerde manier van werken en leidt tot CSS-code die gemakkelijker te onderhouden en te begrijpen is.

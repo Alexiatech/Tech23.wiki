@@ -14,7 +14,7 @@
 
 ## Server-side | 
 * [Templating engine](https://github.com/Alexiatech/Tech23/wiki/Templating)
-* [Application structure](https://github.com/cmda-bt/pt-course-21-22/wiki/structure)
+* [Application structure](https://github.com/Alexiatech/Tech23/wiki/Application-Structure)
 * [Database structure](https://github.com/Alexiatech/Tech23/wiki/Database-structure)
 
 ## Client-side | 

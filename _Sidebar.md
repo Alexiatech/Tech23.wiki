@@ -23,6 +23,6 @@
 * [Client-side Component](https://github.com/Alexiatech/Tech23/wiki/Client-side-component)
 
 ## Meta | 
-* [Feedback](https://github.com/cmda-bt/pt-course-21-22/wiki/feedback)
+* [Feedback](https://github.com/Alexiatech/Tech23/wiki/feedback)
 * [Process](https://github.com/Alexiatech/Tech23/wiki/proces)
 * [Resources](https://github.com/cmda-bt/pt-course-21-22/wiki/resources)

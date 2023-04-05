@@ -9,5 +9,11 @@ Hier de gebruikte bronnen
 * inzichten& [ChatGTP](https://chat.openai.com/)
 
 
+Algemene informatie:
 
+[GITHUB PROJECT TECH](https://github.com/cmda-bt/pt-course-22-23)
+
+[GITHUB BACK-END](https://github.com/cmda-bt/be-course-22-23)
+
+[GITHUB FRONT-END](https://github.com/cmda-bt/fe-course-22-23)
 

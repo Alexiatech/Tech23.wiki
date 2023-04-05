@@ -1,5 +1,8 @@
 Deployment verwijst naar het proces waarbij een applicatie of software toegankelijk wordt gemaakt voor gebruik. Dit omvat meestal het hosten van de applicatie op een server, zodat deze via het internet bereikbaar is. Hosting servicebedrijven bieden serverruimte aan gebruikers tegen betaling en zorgen vaak voor serveronderhoud, beveiliging en connectiviteit.
 
+
+## Hosting
+
 Er zijn verschillende hostingopties beschikbaar, zoals Heroku, Nginx en LiteSpeed Web Server, elk met hun eigen kenmerken en voordelen. Hier is een overzicht in een tabel:
 
 | Functies        | Heroku           | Nginx  | LiteSpeed |

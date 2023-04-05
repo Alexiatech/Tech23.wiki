@@ -38,3 +38,19 @@ Visual Studio Code - Code Editing. Redefined. (2021, 3 november). https://code.v
 Find and fix problems in your JavaScript code - ESLint - Pluggable JavaScript Linter. (2023, 10 maart). https://eslint.org/
 
 ## Linters and Standards
+
+"HTMLHint: Static Code Analysis Tool for HTML." (n.d.). Geraadpleegd op 27 maart 2023, van https://htmlhint.com/
+
+"Tidy (HTML Tidy)." (n.d.). Geraadpleegd op 27 maart 2023, van https://www.html-tidy.org/
+
+"ESLint: Pluggable JavaScript linter." (n.d.). Geraadpleegd op 27 maart 2023, van https://eslint.org/
+
+"axe: Accessibility Testing Engine." (n.d.). Geraadpleegd op 27 maart 2023, van https://www.deque.com/axe/
+
+"JSLint: The JavaScript Code Quality Tool." (n.d.). Geraadpleegd op 27 maart 2023, van https://jslint.com/
+
+"Stylelint: A mighty, modern CSS linter." (n.d.). Geraadpleegd op 27 maart 2023, van https://stylelint.io/
+
+
+## Deployment
+

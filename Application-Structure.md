@@ -1,4 +1,4 @@
-**Index.ejs pagina: **
+**Index.ejs pagina:**
 Dit is de startpagina van mijn applicatie. Hier kan de gebruiker navigeren naar de verschillende onderdelen van de applicatie, zoals de inlogpagina, registratiepagina, en andere functies die beschikbaar zijn.
 
 **Inlogpagina:**

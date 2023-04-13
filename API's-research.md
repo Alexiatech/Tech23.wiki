@@ -10,3 +10,5 @@ Door deze API te integreren in je app, kan je app automatisch gegevens ophalen o
 #  Mijn API
 de APi die ik heb gebruikt op mijn site is random jokes over Chuck Norrris.
 de API gebruikt de fetch methode om een GET-verzoek te maken naar de URL "https://api.chucknorris.io/jokes/random" en haalt zo de grap op. Vervolgens wordt de opgehaalde JSON-respons geconverteerd naar een JavaScript-object met behulp van de response.json() methode. Daarna wordt de grap getoond op de webpagina door de innerHTML eigenschap van het element met het id "quote" te updaten met de waarde van de data.value eigenschap.
+
+omdat mijn. api niet progressive enhancement is heb ik door middel van  <noscript> een p aan gesproken die naar voren komt als de javascript niet werkt zodat het lijkt dan het programma geen problemen heeft. 

@@ -3,7 +3,7 @@
 * [Target Audience](https://github.com/Alexiatech/Tech23/wiki/Target-Audience)
 * [Job Stories](https://github.com/Alexiatech/Tech23/wiki/job-stories)
 * [Requirements](https://github.com/Alexiatech/Tech23/wiki/Requirements)
-* [Design & Styling](https://github.com/cmda-bt/pt-course-21-22/wiki/design)
+* [Design & Styling](https://github.com/Alexiatech/Tech23/wiki/design)
 * [Interface](https://github.com/Alexiatech/Tech23/wiki/Interface)
 
 ## Configuration | 

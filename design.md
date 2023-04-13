@@ -1,2 +1,1 @@
-[styles_tech.pdf](https://github.com/Alexiatech/Tech23/files/11221753/styles_tech.pdf)
-xfun::embed_file("https://github.com/Alexiatech/Tech23/files/11221753/styles_tech).pdf")
+![styles_tech](https://user-images.githubusercontent.com/118124953/231749400-8c3b3d48-1248-4aa6-afc4-988c814e0d06.jpg)

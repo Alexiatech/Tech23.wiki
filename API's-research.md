@@ -8,5 +8,5 @@ Stel dat je een mobiele app wilt maken die de huidige temperatuur weergeeft van 
 Door deze API te integreren in je app, kan je app automatisch gegevens ophalen over de huidige temperatuur en andere relevante weersinformatie op basis van de locatie van de gebruiker. Dit bespaart tijd en kosten en maakt het bouwen van je app veel gemakkelijker.
 
 #  Mijn API
-
-Komt nog. 
+de APi die ik heb gebruikt op mijn site is random jokes over Chuck Norrris.
+de API gebruikt de fetch methode om een GET-verzoek te maken naar de URL "https://api.chucknorris.io/jokes/random" en haalt zo de grap op. Vervolgens wordt de opgehaalde JSON-respons geconverteerd naar een JavaScript-object met behulp van de response.json() methode. Daarna wordt de grap getoond op de webpagina door de innerHTML eigenschap van het element met het id "quote" te updaten met de waarde van de data.value eigenschap.

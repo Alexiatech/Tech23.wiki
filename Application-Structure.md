@@ -1,19 +1,19 @@
 **Index.ejs pagina: **
 Dit is de startpagina van mijn applicatie. Hier kan de gebruiker navigeren naar de verschillende onderdelen van de applicatie, zoals de inlogpagina, registratiepagina, en andere functies die beschikbaar zijn.
 
-**Inlogpagina: **
+**Inlogpagina:**
 Dit is de pagina waar gebruikers kunnen inloggen met hun gebruikersnaam en wachtwoord. Deze pagina is bereikbaar via de knop rechtsboven op de indexpagina.
 
 **Registratiepagina:** 
 Op deze pagina kunnen nieuwe gebruikers zich registreren om toegang te krijgen tot de functionaliteit van de applicatie. Deze pagina is bereikbaar via de inlogpagina of via een knop op de indexpagina.
 
-**Bevestigingspagina: **
+**Bevestigingspagina:**
 Nadat een nieuwe gebruiker zich heeft geregistreerd, wordt deze doorgestuurd naar de bevestigingspagina. Hier kan de gebruiker zijn of haar accountgegevens bekijken en bevestigen dat deze correct zijn.
 
 **Verwijderingspagina:** 
 Als een gebruiker besluit zijn of haar account te verwijderen, kan dit worden gedaan via de verwijderingspagina. Deze pagina is alleen bereikbaar als de gebruiker eerst geregistreerd is.
 
-**Errorpagina: **
+**Errorpagina:**
 Als er fouten optreden tijdens het gebruik van de applicatie, zal de gebruiker worden doorgestuurd naar de foutpagina. Hier kan de gebruiker zien wat er mis is gegaan en hoe dit mogelijk kan worden opgelost.
 
 Kortom, de structuur van mijn applicatie begint op de indexpagina, waar gebruikers kunnen navigeren naar de verschillende onderdelen van de applicatie. De inlog- en registratiepagina's zijn bereikbaar vanaf de indexpagina, terwijl de bevestigings- en verwijderingspagina's alleen bereikbaar zijn nadat de gebruiker zich heeft geregistreerd. Als er problemen optreden, kan de gebruiker worden doorgestuurd naar de foutpagina.

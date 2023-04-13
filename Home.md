@@ -1,1 +1,3 @@
 Welcome to the Tech23 wiki!
+
+Op deze pagina vind je alle onderzoeken die ik heb gedaan voor mijn applicatie en leer je hoe ik te werk ben gegaan met Node.js. Van mijn eerste onderzoek tot het uiteindelijke ontwerp, je zult alles vinden wat je nodig hebt om de volledige reis van mijn applicatie te begrijpen. Of je nu geïnteresseerd bent in het proces achter de schermen of gewoon wat meer wilt leren over Node.js, hier zul je de antwoorden vinden die je zoekt
